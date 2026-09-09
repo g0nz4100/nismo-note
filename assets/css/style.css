@@ -988,6 +988,8 @@ footer p { color: var(--light-gray); font-size: 0.85rem; }
 @media (max-width: 768px) {
   /* Hero */
   .hero { min-height: auto; padding: 50px 0 40px; }
+  .hero .row { flex-direction: column; }
+  .hero .col-lg-5, .hero .col-lg-7 { width: 100% !important; max-width: 100% !important; flex: 0 0 100% !important; }
   .hero-photo-main { height: 220px; }
   .hero-photo-wrap { margin-top: 8px; }
   .hero-title { font-size: clamp(2rem, 10vw, 3rem); }
