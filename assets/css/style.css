@@ -209,8 +209,8 @@ body {
 }
 
 @keyframes rally-photo-pan {
-  from { transform: scale(1.04) translateX(-1%); }
-  to { transform: scale(1.12) translateX(1%); }
+  from { transform: scale(1.08) translateX(-1%); }
+  to { transform: scale(1.08) translateX(1%); }
 }
 
 .hero-photo-label {
@@ -289,18 +289,28 @@ body {
 .hero-copy-title {
   color: var(--white);
   font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-  font-size: 1.08rem;
+  font-size: 1rem;
   font-weight: 800;
   line-height: 1.25;
   margin-bottom: 12px;
 }
 
-.hero-desc p:not(.hero-copy-title) {
-  margin: 0 0 12px;
+.hero-copy-features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-.hero-desc strong {
+.hero-copy-features li {
+  margin-bottom: 9px;
+}
+
+.hero-copy-features strong {
   color: var(--white);
+}
+
+.hero-copy-legal {
+  margin: 12px 0 0;
 }
 
 .btn-nismo {
