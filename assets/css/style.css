@@ -18,7 +18,7 @@ html { scroll-behavior: smooth; overflow-x: hidden; }
 body {
   background-color: var(--black);
   color: var(--white);
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   overflow-x: hidden;
   max-width: 100vw;
 }
@@ -58,7 +58,7 @@ body {
 }
 
 .navbar-brand {
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: 1.2rem;
   font-weight: 800;
   letter-spacing: 4px;
@@ -182,7 +182,7 @@ body {
 .hero-photo-label {
   position: absolute;
   bottom: 16px; right: 16px;
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 4px;
@@ -221,7 +221,7 @@ body {
 }
 
 .hero-title {
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: clamp(2.2rem, 5.5vw, 4.5rem);
   font-weight: 900;
   line-height: 1.05;
@@ -347,7 +347,7 @@ body {
 .stat-item:last-child { border-right: none; }
 
 .stat-number {
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: 1.6rem;
   font-weight: 700;
   color: var(--red);
@@ -370,7 +370,7 @@ body {
 }
 
 .section-title {
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: clamp(1.4rem, 3vw, 2rem);
   font-weight: 700;
   text-transform: uppercase;
@@ -544,7 +544,7 @@ body {
 }
 
 .cta-section h2 {
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: clamp(1.6rem, 4vw, 2.8rem);
   font-weight: 700;
   text-transform: uppercase;
@@ -704,7 +704,7 @@ body {
 .footer-invite-copy h2 {
   margin: 4px 0;
   color: var(--white);
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: clamp(1rem, 2vw, 1.3rem);
   font-weight: 700;
   letter-spacing: 1px;
@@ -772,7 +772,7 @@ body {
 
 .footer-brand {
   color: var(--white);
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: 0.92rem;
   font-weight: 800;
   letter-spacing: 2px;
@@ -784,7 +784,7 @@ body {
   display: block;
   margin-top: 4px;
   color: var(--light-gray);
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: 0.55rem;
   font-weight: 600;
   letter-spacing: 3px;
@@ -999,7 +999,7 @@ body {
 }
 
 .page-hero h1 {
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: clamp(1.6rem, 4vw, 3rem);
   font-weight: 700;
   text-transform: uppercase;
@@ -1041,7 +1041,7 @@ body {
 }
 
 .media-placeholder span {
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: 0.85rem;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -1067,7 +1067,7 @@ body {
 
 .media-video-placeholder h3 {
   margin: 14px 0 6px;
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: 1rem;
   letter-spacing: 1px;
 }
@@ -1147,7 +1147,7 @@ body {
 }
 
 .info-block h4 {
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 2px;
@@ -1206,7 +1206,7 @@ body {
   position: absolute;
   right: -20px; top: 50%;
   transform: translateY(-50%) rotate(90deg);
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: 0.55rem;
   letter-spacing: 6px;
   color: rgba(224,0,0,0.06);
@@ -1222,7 +1222,7 @@ body {
 }
 
 .lapaz-title {
-  font-family: 'Outfit', 'Century Gothic', 'Avenir Next', sans-serif;
+  font-family: 'Urbanist', 'Century Gothic', 'Avenir Next', sans-serif;
   font-size: 1rem;
   font-weight: 700;
   letter-spacing: 2px;
@@ -1394,4 +1394,142 @@ body {
   .stat-number { font-size: 1rem; }
   .hero-photo-main { height: 190px; }
   #mainCarousel .carousel-item { height: 180px; }
+}
+
+/* ===== SIMPLIFIED FOOTER ===== */
+.site-footer {
+  padding: 42px 0 0;
+  border-top-color: rgba(224,0,0,0.25);
+  background: #101010;
+}
+
+.site-footer::before {
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--red), transparent);
+  background-size: auto;
+  animation: none;
+}
+
+.site-footer::after { display: none; }
+
+.footer-brand-lockup { gap: 12px; margin-bottom: 12px; }
+
+.footer-brand-icon {
+  border-radius: 12px;
+  background: rgba(224,0,0,0.1);
+  box-shadow: none;
+}
+
+.footer-brand { font-size: 1rem; letter-spacing: 1.5px; }
+
+.footer-brand-subtitle {
+  margin-top: 3px;
+  color: var(--light-gray);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+}
+
+.footer-description {
+  margin: 0 0 13px;
+  color: var(--light-gray);
+  font-size: 0.82rem;
+}
+
+.footer-badge {
+  padding: 6px 11px;
+  border-radius: 5px;
+  color: var(--red-glow);
+  font-size: 0.6rem;
+}
+
+.footer-heading {
+  margin: 3px 0 14px;
+  color: var(--white);
+  font-size: 0.72rem;
+  letter-spacing: 1.8px;
+}
+
+.footer-links { gap: 8px; }
+
+.footer-links a {
+  gap: 9px;
+  padding: 2px 0;
+  font-size: 0.83rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-links a i {
+  width: 19px;
+  height: 19px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--red);
+  font-size: 0.88rem;
+}
+
+.footer-links a:hover { transform: translateX(3px); }
+.footer-contact-intro { margin: 0 0 12px; color: var(--light-gray); font-size: 0.82rem; }
+
+.footer-whatsapp-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 340px;
+  padding: 12px 14px;
+  border: 1px solid var(--gray);
+  border-radius: 8px;
+  background: #151515;
+  color: var(--white);
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.footer-whatsapp-link:hover,
+.footer-whatsapp-link:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(224,0,0,0.65);
+  background: #191313;
+  color: var(--white);
+}
+
+.footer-whatsapp-icon {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: rgba(37,211,102,0.1);
+  color: #25d366;
+  font-size: 1.15rem;
+}
+
+.footer-whatsapp-copy { display: flex; flex-direction: column; gap: 2px; }
+.footer-whatsapp-copy strong { font-size: 0.82rem; font-weight: 700; }
+.footer-whatsapp-copy small { color: var(--light-gray); font-size: 0.75rem; }
+.footer-whatsapp-arrow { margin-left: auto; color: var(--red); }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding: 14px 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  color: #777;
+  font-size: 0.72rem;
+}
+
+.footer-thanks { color: #888; }
+.footer-thanks i { margin-right: 5px; color: var(--red); }
+
+@media (max-width: 575.98px) {
+  .site-footer { padding-top: 34px; }
+  .footer-bottom { align-items: flex-start; flex-direction: column; gap: 7px; margin-top: 24px; }
+  .footer-whatsapp-link { max-width: none; }
 }
