@@ -1162,6 +1162,7 @@ body {
 .gallery-categories {
   position: static;
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 8px;
   margin: 0 0 16px;
@@ -1214,6 +1215,10 @@ body {
   height: clamp(440px, 76vh, 800px);
   object-fit: cover;
   background: radial-gradient(ellipse at center, #202020 0%, #080808 76%);
+}
+
+.gallery-carousel .carousel-item img.gallery-photo-portrait {
+  object-fit: contain;
 }
 
 .gallery-photo-caption {
@@ -1271,8 +1276,20 @@ body {
 @media (max-width: 575.98px) {
   .gallery-showcase { padding: 10px; }
   .gallery-showcase-top { margin-bottom: 12px; font-size: 0.62rem; letter-spacing: 1px; }
-  .gallery-categories { gap: 5px; margin-bottom: 12px; }
-  .gallery-categories [data-bs-target] { gap: 6px; padding: 8px 10px; font-size: 0.65rem; letter-spacing: 1px; }
+  .gallery-categories {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 5px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    scrollbar-color: var(--red) var(--dark2);
+    scrollbar-width: thin;
+  }
+  .gallery-categories::-webkit-scrollbar { height: 4px; }
+  .gallery-categories::-webkit-scrollbar-thumb { background: var(--red); }
+  .gallery-categories [data-bs-target] { gap: 6px; padding: 8px 10px; font-size: 0.65rem; letter-spacing: 1px; white-space: nowrap; }
   .gallery-carousel .carousel-item img { height: 420px; }
   .gallery-photo-caption { padding: 56px 18px 18px; }
   .gallery-photo-caption p { font-size: 0.76rem; }
