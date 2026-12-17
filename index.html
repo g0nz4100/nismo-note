@@ -67,7 +67,7 @@
         <!-- Foto principal derecha -->
         <div class="col-lg-7">
           <div class="hero-photo-wrap">
-            <div id="heroPhotoCarousel" class="carousel slide hero-photo-carousel" data-bs-ride="carousel" data-bs-interval="4500">
+            <div id="heroPhotoCarousel" class="carousel slide hero-photo-carousel" data-bs-ride="carousel" data-bs-interval="4000" data-bs-pause="false">
               <div class="carousel-indicators">
                 <button type="button" data-bs-target="#heroPhotoCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto exterior"></button>
                 <button type="button" data-bs-target="#heroPhotoCarousel" data-bs-slide-to="1" aria-label="Foto interior"></button>
@@ -75,24 +75,27 @@
               </div>
               <div class="carousel-inner">
                 <div class="carousel-item active">
-                  <div class="img-placeholder hero-photo-main">
+                  <img class="hero-photo-main hero-photo-image" src="assets/images/nismo-exterior.jpg" alt="Vista exterior del Nissan Note NISMO" hidden />
+                  <div class="img-placeholder hero-photo-main hero-photo-fallback">
                     <i class="bi bi-car-front-fill"></i>
                     <span>Exterior del vehículo</span>
                     <small>Agrega una foto real en assets/images/nismo-exterior.jpg</small>
                   </div>
                 </div>
                 <div class="carousel-item">
-                  <div class="img-placeholder hero-photo-main">
+                  <img class="hero-photo-main hero-photo-image" src="assets/images/nismo-interior.png" alt="Interior del Nissan Note NISMO" hidden />
+                  <div class="img-placeholder hero-photo-main hero-photo-fallback">
                     <i class="bi bi-person-fill"></i>
                     <span>Interior NISMO</span>
-                    <small>Agrega una foto real en assets/images/nismo-interior.jpg</small>
+                    <small>Agrega una foto real en assets/images/nismo-interior.png</small>
                   </div>
                 </div>
                 <div class="carousel-item">
-                  <div class="img-placeholder hero-photo-main">
+                  <img class="hero-photo-main hero-photo-image" src="assets/images/nismo-detalles.JPG" alt="Detalles deportivos del Nissan Note NISMO" hidden />
+                  <div class="img-placeholder hero-photo-main hero-photo-fallback">
                     <i class="bi bi-lightning-charge-fill"></i>
                     <span>Detalles deportivos</span>
-                    <small>Agrega una foto real en assets/images/nismo-detalles.jpg</small>
+                    <small>Agrega una foto real en assets/images/nismo-detalles.JPG</small>
                   </div>
                 </div>
               </div>

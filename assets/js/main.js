@@ -27,6 +27,19 @@ document.querySelectorAll('.nav-link').forEach(link => {
   }
 });
 
+// ===== HERO PHOTO FALLBACKS =====
+document.querySelectorAll('.hero-photo-image').forEach(image => {
+  const updateVisibility = () => {
+    const isLoaded = image.complete && image.naturalWidth > 0;
+    image.hidden = !isLoaded;
+    image.nextElementSibling.hidden = isLoaded;
+  };
+
+  image.addEventListener('load', updateVisibility);
+  image.addEventListener('error', updateVisibility);
+  if (image.complete) updateVisibility();
+});
+
 // ===== SPEED LINES =====
 const hero = document.querySelector('.hero');
 if (hero) {
