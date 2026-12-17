@@ -280,10 +280,27 @@ body {
 
 .hero-desc {
   color: var(--light-gray);
-  font-size: 1.05rem;
-  line-height: 1.7;
+  font-size: 0.88rem;
+  line-height: 1.5;
   max-width: 480px;
-  margin: 20px 0 32px;
+  margin: 16px 0 24px;
+}
+
+.hero-copy-title {
+  color: var(--white);
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.hero-desc p:not(.hero-copy-title) {
+  margin: 0 0 12px;
+}
+
+.hero-desc strong {
+  color: var(--white);
 }
 
 .btn-nismo {
@@ -1360,7 +1377,7 @@ body {
   .hero-photo-main { height: 300px; }
   .hero-photo-wrap { margin-top: 8px; }
   .hero-title { font-size: clamp(2rem, 10vw, 3rem); }
-  .hero-desc { font-size: 0.92rem; max-width: 100%; margin: 14px 0 24px; }
+  .hero-desc { font-size: 0.82rem; max-width: 100%; margin: 14px 0 24px; }
   .hero-badge { font-size: 0.6rem; letter-spacing: 1.5px; padding: 5px 12px; }
 
   /* Botones */
