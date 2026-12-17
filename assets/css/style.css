@@ -1103,8 +1103,7 @@ body {
   color: var(--white);
 }
 
-.media-placeholder i,
-.media-video-placeholder > i {
+.media-placeholder i {
   color: var(--red);
   font-size: 2.5rem;
 }
@@ -1300,30 +1299,61 @@ body {
   .gallery-carousel .carousel-control-next { width: 36px; height: 36px; margin: 0 8px; }
 }
 
-.media-video-placeholder {
-  min-height: 280px;
-  padding: 32px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background: linear-gradient(135deg, var(--dark2), #1a0000);
-  border: 1px solid rgba(224,0,0,0.3);
-  border-radius: 4px;
+.video-showcase {
+  display: grid;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
-.media-video-placeholder h2,
-.media-video-placeholder h3 {
-  margin: 14px 0 6px;
+.video-showcase-card {
+  padding: clamp(16px, 3vw, 28px);
+  background: linear-gradient(145deg, #151515, #080808);
+  border: 1px solid rgba(224, 0, 0, 0.3);
+  border-left: 4px solid var(--red);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.video-showcase-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  margin-bottom: 16px;
+}
+
+.video-showcase-heading h2 {
+  margin: 0;
   font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-  font-size: 1rem;
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
   letter-spacing: 1px;
 }
 
-.media-video-placeholder p {
-  margin: 0;
-  color: var(--light-gray);
+.video-showcase-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--red);
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.video-showcase-frame {
+  overflow: hidden;
+  background: #080808;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.video-showcase-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 .spec-card {

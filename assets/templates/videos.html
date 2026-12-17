@@ -44,10 +44,39 @@
 
   <main class="content-section">
     <div class="container">
-      <div class="media-video-placeholder video-page-placeholder">
-        <i class="bi bi-play-circle"></i>
-        <h2>Video del Nissan Note NISMO</h2>
-        <p>Cuando tengas el video, agrégalo en <strong>assets/videos/nissan-note-nismo.mp4</strong>.</p>
+      <div class="video-showcase">
+        <section class="video-showcase-card" aria-labelledby="exterior-video-title">
+          <div class="video-showcase-heading">
+            <span class="video-showcase-label"><i class="bi bi-car-front-fill"></i> Exterior</span>
+            <h2 id="exterior-video-title">Recorrido alrededor del NISMO</h2>
+          </div>
+          <div class="ratio ratio-16x9 video-showcase-frame">
+            <iframe
+              src="https://www.youtube.com/embed/sE8f7KgGLY4?si=Kv1ytZthxoMIIanM"
+              title="Recorrido exterior del Nissan Note NISMO"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </section>
+
+        <section class="video-showcase-card" aria-labelledby="interior-video-title">
+          <div class="video-showcase-heading">
+            <span class="video-showcase-label"><i class="bi bi-person-fill"></i> Interior</span>
+            <h2 id="interior-video-title">Un vistazo al interior</h2>
+          </div>
+          <div class="ratio ratio-16x9 video-showcase-frame">
+            <iframe
+              src="https://www.youtube.com/embed/sE8f7KgGLY4?si=Kv1ytZthxoMIIanM"
+              title="Interior del Nissan Note NISMO"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+        </section>
       </div>
       <div class="text-center mt-4">
         <a href="galeria.html" class="btn-outline-nismo"><i class="bi bi-camera-fill me-2"></i>Ver fotos</a>
