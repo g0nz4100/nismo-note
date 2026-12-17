@@ -558,20 +558,6 @@ body {
   font-weight: 400;
 }
 
-.feature-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  margin-top: 12px;
-  color: var(--red-glow);
-  font-size: 0.8rem;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.feature-link:hover,
-.feature-link:focus-visible { color: var(--white); }
-
 /* ===== CTA ===== */
 .cta-section {
   background: linear-gradient(135deg, var(--red-dark), var(--red));
