@@ -1496,32 +1496,40 @@ body {
 .footer-brand { font-size: 1rem; letter-spacing: 1.5px; }
 
 .footer-brand-subtitle {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  margin-top: 3px;
-  color: var(--light-gray);
-  font-size: 0.62rem;
-  font-weight: 600;
-  letter-spacing: 1.6px;
+  gap: 8px;
+  margin-top: 5px;
+  padding: 5px 9px;
+  border-left: 3px solid var(--red);
+  background: linear-gradient(105deg, rgba(224,0,0,0.2), rgba(224,0,0,0.04));
+  color: var(--white);
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 100%, 0 100%);
 }
 
 .footer-brand-subtitle::before {
   content: '';
-  width: 6px;
-  height: 6px;
-  flex: 0 0 6px;
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
   border-radius: 50%;
   background: var(--red-glow);
-  box-shadow: 0 0 8px rgba(255,32,32,0.7);
+  box-shadow: 0 0 9px rgba(255,32,32,0.85);
   animation: footer-nismo-pulse 2.2s ease-in-out infinite;
 }
 
 .footer-brand-subtitle::after {
   content: '';
-  width: 22px;
-  height: 1px;
-  background: linear-gradient(90deg, var(--red), transparent);
+  width: 25px;
+  height: 12px;
+  flex: 0 0 25px;
+  background: repeating-linear-gradient(115deg, var(--red-glow) 0 2px, transparent 2px 6px);
+  animation: footer-racing-stripes 1.4s linear infinite;
 }
 
 @keyframes footer-nismo-pulse {
@@ -1529,8 +1537,13 @@ body {
   50% { opacity: 0.55; transform: scale(0.78); }
 }
 
+@keyframes footer-racing-stripes {
+  to { background-position: 6px 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .footer-brand-subtitle::before { animation: none; }
+  .footer-brand-subtitle::before,
+  .footer-brand-subtitle::after { animation: none; }
 }
 
 .footer-description {
