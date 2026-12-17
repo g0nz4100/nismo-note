@@ -11,7 +11,7 @@
   <!-- Bootstrap Icons -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <!-- Custom CSS -->
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
@@ -27,10 +27,14 @@
       <div class="collapse navbar-collapse" id="navMenu">
         <ul class="navbar-nav ms-auto gap-1">
           <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="assets/templates/galeria.html">Fotos y videos</a></li>
-          <li class="nav-item"><a class="nav-link" href="assets/templates/mecanica.html">Especificaciones Mecánicas</a></li>
+          <li class="nav-item"><a class="nav-link" href="assets/templates/galeria.html">Fotos</a></li>
+          <li class="nav-item"><a class="nav-link" href="assets/templates/videos.html">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="assets/templates/mecanica.html">Mecánica</a></li>
           <li class="nav-item"><a class="nav-link" href="assets/templates/papeles.html">Documentos</a></li>
         </ul>
+        <a class="nav-whatsapp" href="https://wa.me/59171586475?text=Hola,%20me%20interesa%20el%20Nissan%20Note%20NISMO" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-whatsapp"></i><span>WhatsApp</span>
+        </a>
       </div>
     </div>
   </nav>
@@ -42,36 +46,64 @@
 
         <!-- Texto izquierda -->
         <div class="col-lg-5">
-          <div class="hero-badge">Versión Deportivo</div>
+          <div class="hero-badge"><i class="bi bi-lightning-charge-fill"></i> Nissan Note · NISMO</div>
           <h1 class="hero-title">
             Nissan
             <span class="model">NOTE</span>
             <span class="version">NISMO</span>
           </h1>
           <p class="hero-desc">
-            El NISSAN<strong style="color:#fff;">Note NISMO</strong> con motor
-            <strong style="color:#fff;">1.6L 110HP</strong>, caja mecanica de reacción rápida para cambios instantáneos,
-            butacas deportivas, estructura de carrocería reforzada y kit aerodinámico
-            NISMO de fábrica. Importado vía Zona Franca, único dueño, papeles al día.
-            Ideal para las <strong style="color:#fff;">pendientes y/o Topografia de La Paz</strong> —
-            potencia y fuerza. 
+            Un compacto con carácter deportivo: motor
+            <strong style="color:#fff;">1.6L HR16DE</strong>, transmisión manual de
+            <strong style="color:#fff;">5 velocidades</strong> y detalles NISMO.
+            Único dueño. Revisa sus características, consulta por los documentos y decide con tranquilidad.
           </p>
           <div class="d-flex flex-wrap gap-3">
-            <a href="assets/templates/mecanica.html" class="btn-nismo">Ver Especificaciones</a>
-            <a href="assets/templates/galeria.html" class="btn-outline-nismo">Ver fotos y videos</a>
+            <a href="assets/templates/mecanica.html" class="btn-nismo"><i class="bi bi-gear-fill me-2"></i>Ficha mecánica</a>
+            <a href="assets/templates/galeria.html" class="btn-outline-nismo"><i class="bi bi-camera-fill me-2"></i>Ver fotos</a>
           </div>
         </div>
 
         <!-- Foto principal derecha -->
         <div class="col-lg-7">
           <div class="hero-photo-wrap">
-            <div class="img-placeholder hero-photo-main">
-              <i class="bi bi-car-front-fill"></i>
-              <span>FOTO PRINCIPAL</span>
-              <small>Reemplaza con: &lt;img src="assets/images/foto1.jpg"&gt;</small>
+            <div id="heroPhotoCarousel" class="carousel slide hero-photo-carousel" data-bs-ride="carousel" data-bs-interval="4500">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroPhotoCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto exterior"></button>
+                <button type="button" data-bs-target="#heroPhotoCarousel" data-bs-slide-to="1" aria-label="Foto interior"></button>
+                <button type="button" data-bs-target="#heroPhotoCarousel" data-bs-slide-to="2" aria-label="Foto de detalles NISMO"></button>
+              </div>
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="img-placeholder hero-photo-main">
+                    <i class="bi bi-car-front-fill"></i>
+                    <span>Exterior del vehículo</span>
+                    <small>Agrega una foto real en assets/images/nismo-exterior.jpg</small>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="img-placeholder hero-photo-main">
+                    <i class="bi bi-person-fill"></i>
+                    <span>Interior NISMO</span>
+                    <small>Agrega una foto real en assets/images/nismo-interior.jpg</small>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="img-placeholder hero-photo-main">
+                    <i class="bi bi-lightning-charge-fill"></i>
+                    <span>Detalles deportivos</span>
+                    <small>Agrega una foto real en assets/images/nismo-detalles.jpg</small>
+                  </div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#heroPhotoCarousel" data-bs-slide="prev" aria-label="Foto anterior">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#heroPhotoCarousel" data-bs-slide="next" aria-label="Foto siguiente">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              </button>
             </div>
-            <!-- <img src="assets/images/foto1.jpg" alt="Nissan Note NISMO" class="hero-photo-main"> -->
-            <div class="hero-photo-label">NISMO</div>
+            <div class="hero-photo-label"><i class="bi bi-speedometer2 me-1"></i>NISMO</div>
           </div>
         </div>
 
@@ -103,71 +135,39 @@
     </div>
   </div>
 
-  <!-- ===== GALERÍA CARRUSEL ===== -->
-  <section class="carousel-section" id="galeria">
+  <!-- ===== COMPRA INFORMADA ===== -->
+  <section class="features-section buyer-info-section">
     <div class="container">
       <div class="text-center mb-5 fade-up">
-        <h2 class="section-title mx-auto" style="display:inline-block;">Galería</h2>
-        <p class="section-subtitle">Cada ángulo cuenta una historia deportiva</p>
+        <div class="hero-badge"><i class="bi bi-shield-check"></i> Compra informada</div>
+        <h2 class="section-title">Compara más que el precio</h2>
+        <p class="section-subtitle">Revisa los detalles importantes antes de decidir.</p>
       </div>
-
-      <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
-
-        <div class="carousel-indicators">
-          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
-          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
-          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
-          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3"></button>
-          <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="4"></button>
+      <div class="row g-4">
+        <div class="col-md-4 fade-up">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-gear-wide-connected"></i></div>
+            <h5>Datos mecánicos claros</h5>
+            <p>Consulta motor, transmisión y especificaciones para comparar con lo que necesitas.</p>
+            <a href="assets/templates/mecanica.html" class="feature-link">Ver ficha mecánica <i class="bi bi-arrow-right"></i></a>
+          </div>
         </div>
-
-        <div class="carousel-inner">
-
-          <div class="carousel-item active">
-            <div class="img-placeholder">
-              <i class="bi bi-camera-fill"></i>
-              <span>FOTO EXTERIOR 1 — assets/images/galeria1.jpg</span>
-            </div>
-            <!-- <img src="assets/images/galeria1.jpg" alt="Note NISMO exterior"> -->
+        <div class="col-md-4 fade-up">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-file-earmark-check"></i></div>
+            <h5>Documentación disponible</h5>
+            <p>Conoce el estado de los documentos y pregunta cualquier detalle antes de decidir.</p>
+            <a href="assets/templates/papeles.html" class="feature-link">Ver documentos <i class="bi bi-arrow-right"></i></a>
           </div>
-
-          <div class="carousel-item">
-            <div class="img-placeholder">
-              <i class="bi bi-camera-fill"></i>
-              <span>FOTO EXTERIOR 2 — assets/images/galeria2.jpg</span>
-            </div>
-          </div>
-
-          <div class="carousel-item">
-            <div class="img-placeholder">
-              <i class="bi bi-camera-fill"></i>
-              <span>INTERIOR — assets/images/galeria3.jpg</span>
-            </div>
-          </div>
-
-          <div class="carousel-item">
-            <div class="img-placeholder">
-              <i class="bi bi-camera-fill"></i>
-              <span>MOTOR — assets/images/galeria4.jpg</span>
-            </div>
-          </div>
-
-          <div class="carousel-item">
-            <div class="img-placeholder">
-              <i class="bi bi-camera-fill"></i>
-              <span>DETALLE NISMO — assets/images/galeria5.jpg</span>
-            </div>
-          </div>
-
         </div>
-
-        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
-          <span class="carousel-control-prev-icon"></span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
-          <span class="carousel-control-next-icon"></span>
-        </button>
-
+        <div class="col-md-4 fade-up">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-chat-dots"></i></div>
+            <h5>Trato directo</h5>
+            <p>Escribe por WhatsApp y consulta directamente al propietario.</p>
+            <a href="https://wa.me/59171586475?text=Hola,%20quiero%20consultar%20sobre%20el%20Nissan%20Note%20NISMO" target="_blank" rel="noopener noreferrer" class="feature-link">Consultar por WhatsApp <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -176,8 +176,8 @@
   <section class="features-section">
     <div class="container">
       <div class="text-center mb-5 fade-up">
-        <h2 class="section-title mx-auto" style="display:inline-block;">¿Por qué el NISMO?</h2>
-        <p class="section-subtitle">Lo que lo hace diferente a todos los demás</p>
+        <h2 class="section-title mx-auto" style="display:inline-block;">La identidad NISMO</h2>
+        <p class="section-subtitle">Una propuesta deportiva con datos claros para comparar</p>
       </div>
 
       <div class="row g-4">
@@ -185,32 +185,32 @@
         <div class="col-md-6 col-lg-3 fade-up">
           <div class="feature-card">
             <div class="feature-icon"><i class="bi bi-lightning-charge-fill"></i></div>
-            <h5>Reacción Instantánea</h5>
-            <p>Caja corta Sport Shift NISMO con recorrido reducido. Cambias de velocidad hasta un 40% más rápido que en un Note normal — crucial en subidas empinadas.</p>
+            <h5>Versión NISMO</h5>
+            <p>Un compacto con identidad deportiva. Consulta las fotos para revisar sus detalles exteriores e interiores.</p>
           </div>
         </div>
 
         <div class="col-md-6 col-lg-3 fade-up">
           <div class="feature-card">
             <div class="feature-icon"><i class="bi bi-gear-fill"></i></div>
-            <h5>Motor 1600cc 110HP</h5>
-            <p>HR16DE de 1.6L con 153 Nm de torque. Potencia real para arrancar en pendiente, superar al tráfico y mantener el ritmo en carretera sin esfuerzo.</p>
+            <h5>Motor 1.6L</h5>
+            <p>Motor de 1600cc según la información disponible. Escríbeme para resolver cualquier duda sobre la ficha.</p>
           </div>
         </div>
 
         <div class="col-md-6 col-lg-3 fade-up">
           <div class="feature-card">
-            <div class="feature-icon"><i class="bi bi-person-fill"></i></div>
-            <h5>Butacas Deportivas</h5>
-            <p>Asientos tipo butaca con soporte lateral reforzado, tapizado deportivo con costuras rojas NISMO. Te sostienen en curvas y te hacen sentir el auto de verdad.</p>
+            <div class="feature-icon"><i class="bi bi-arrow-left-right"></i></div>
+            <h5>Transmisión manual</h5>
+            <p>Caja mecánica de 5 velocidades, una característica práctica para quien prefiere control manual.</p>
           </div>
         </div>
 
         <div class="col-md-6 col-lg-3 fade-up">
           <div class="feature-card">
-            <div class="feature-icon"><i class="bi bi-shield-fill-check"></i></div>
-            <h5>Carrocería Reforzada</h5>
-            <p>Estructura con puntos de soldadura adicionales NISMO, suspensión afinada y kit aerodinámico de fábrica. Más rígido, más seguro, más deportivo.</p>
+            <div class="feature-icon"><i class="bi bi-search"></i></div>
+            <h5>Compra con criterio</h5>
+            <p>Compara el estado, el precio y los documentos. Puedes hacer tus consultas antes de tomar una decisión.</p>
           </div>
         </div>
 
@@ -222,7 +222,7 @@
   <section class="cta-section">
     <div class="container">
       <h2 class="fade-up">¿Listo para llevártelo?</h2>
-      <p class="fade-up">Precio negociable y papeles al día. Escríbeme para más información.</p>
+      <p class="fade-up">Consulta el precio, los documentos y cualquier detalle del vehículo por WhatsApp.</p>
       <div class="d-flex flex-wrap justify-content-center gap-3 fade-up">
         <a href="https://wa.me/59171586475?text=Hola,%20me%20interesa%20el%20Nissan%20Note%20NISMO" target="_blank" rel="noopener noreferrer" class="btn-white">
           <i class="bi bi-whatsapp me-2"></i>Contactar por WhatsApp
@@ -253,8 +253,9 @@
           <h2 class="footer-heading">Explora</h2>
           <ul class="footer-links">
             <li><a href="index.html"><i class="bi bi-house-door"></i><span>Inicio</span></a></li>
-            <li><a href="assets/templates/galeria.html"><i class="bi bi-camera-reels"></i><span>Fotos y videos</span></a></li>
-            <li><a href="assets/templates/mecanica.html"><i class="bi bi-gear-wide-connected"></i><span>Especificaciones mecánicas</span></a></li>
+            <li><a href="assets/templates/galeria.html"><i class="bi bi-camera-reels"></i><span>Fotos</span></a></li>
+            <li><a href="assets/templates/videos.html"><i class="bi bi-play-btn"></i><span>Videos</span></a></li>
+            <li><a href="assets/templates/mecanica.html"><i class="bi bi-gear-wide-connected"></i><span>Mecánica</span></a></li>
             <li><a href="assets/templates/papeles.html"><i class="bi bi-file-earmark-text"></i><span>Documentos</span></a></li>
           </ul>
         </div>
