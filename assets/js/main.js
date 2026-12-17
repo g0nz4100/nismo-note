@@ -40,6 +40,12 @@ document.querySelectorAll('.hero-photo-image').forEach(image => {
   if (image.complete) updateVisibility();
 });
 
+document.querySelectorAll('.hero-photo-image, .gallery-carousel img').forEach(image => {
+  image.draggable = false;
+  image.addEventListener('contextmenu', event => event.preventDefault());
+  image.addEventListener('dragstart', event => event.preventDefault());
+});
+
 // ===== SPEED LINES =====
 const hero = document.querySelector('.hero');
 if (hero) {

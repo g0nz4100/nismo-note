@@ -200,7 +200,13 @@ body {
   transition: transform 0.6s ease;
 }
 
-.hero-photo-image { object-fit: cover; }
+.hero-photo-image,
+.gallery-carousel img {
+  object-fit: cover;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
 .hero-photo-image[hidden],
 .hero-photo-fallback[hidden] { display: none !important; }
 
@@ -1228,6 +1234,7 @@ body {
   left: 0;
   padding: 74px 34px 28px;
   background: linear-gradient(0deg, rgba(0,0,0,0.94), rgba(0,0,0,0.55) 58%, transparent);
+  pointer-events: none;
 }
 
 .gallery-photo-caption > span {
