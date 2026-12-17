@@ -1223,10 +1223,6 @@ body {
   background: radial-gradient(ellipse at center, #202020 0%, #080808 76%);
 }
 
-.gallery-carousel .carousel-item img.gallery-photo-portrait {
-  object-fit: contain;
-}
-
 .gallery-photo-caption {
   position: absolute;
   right: 0;
