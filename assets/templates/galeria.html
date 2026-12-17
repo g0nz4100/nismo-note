@@ -46,27 +46,58 @@
     <div class="container">
       <section class="mb-5" aria-labelledby="photos-title">
         <div class="text-center mb-5 fade-up">
-          <h2 class="section-title" id="photos-title">Fotos del vehículo</h2>
-          <p class="section-subtitle">Exterior, interior y detalles NISMO</p>
+          <h2 class="section-title" id="photos-title">NISMO en imágenes</h2>
+          <p class="section-subtitle">Recorre el exterior, el interior y los detalles</p>
         </div>
-        <div class="row g-4">
-          <div class="col-sm-6 col-lg-4 fade-up">
-            <div class="media-placeholder"><i class="bi bi-car-front-fill"></i><span>Foto exterior</span><small>Agrega galeria1.jpg en assets/images/</small></div>
+        <div class="gallery-showcase fade-up">
+          <div class="gallery-showcase-top">
+            <span><i class="bi bi-speedometer2"></i> RECORRIDO VISUAL NISMO</span>
+            <span class="gallery-photo-count">03 VISTAS</span>
           </div>
-          <div class="col-sm-6 col-lg-4 fade-up">
-            <div class="media-placeholder"><i class="bi bi-camera-fill"></i><span>Vista lateral</span><small>Agrega galeria2.jpg en assets/images/</small></div>
-          </div>
-          <div class="col-sm-6 col-lg-4 fade-up">
-            <div class="media-placeholder"><i class="bi bi-person-fill"></i><span>Interior</span><small>Agrega galeria3.jpg en assets/images/</small></div>
-          </div>
-          <div class="col-sm-6 col-lg-4 fade-up">
-            <div class="media-placeholder"><i class="bi bi-gear-fill"></i><span>Motor</span><small>Agrega galeria4.jpg en assets/images/</small></div>
-          </div>
-          <div class="col-sm-6 col-lg-4 fade-up">
-            <div class="media-placeholder"><i class="bi bi-lightning-charge-fill"></i><span>Detalles NISMO</span><small>Agrega galeria5.jpg en assets/images/</small></div>
-          </div>
-          <div class="col-sm-6 col-lg-4 fade-up">
-            <div class="media-placeholder"><i class="bi bi-disc-fill"></i><span>Rines y neumáticos</span><small>Agrega una foto en assets/images/</small></div>
+          <div id="nismoGalleryCarousel" class="carousel slide carousel-fade gallery-carousel" data-bs-ride="carousel" data-bs-interval="5500" data-bs-pause="hover">
+            <div class="carousel-indicators gallery-categories" aria-label="Categorías de fotos">
+              <button type="button" class="active" data-bs-target="#nismoGalleryCarousel" data-bs-slide-to="0" aria-current="true" aria-label="Ver exterior">
+                <i class="bi bi-car-front-fill"></i><span>Exterior</span>
+              </button>
+              <button type="button" data-bs-target="#nismoGalleryCarousel" data-bs-slide-to="1" aria-label="Ver interior">
+                <i class="bi bi-person-fill"></i><span>Interior</span>
+              </button>
+              <button type="button" data-bs-target="#nismoGalleryCarousel" data-bs-slide-to="2" aria-label="Ver detalles">
+                <i class="bi bi-lightning-charge-fill"></i><span>Detalles</span>
+              </button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="../images/nismo-exterior-hero.jpg" alt="Vista exterior del Nissan Note NISMO 2017" fetchpriority="high" />
+                <div class="gallery-photo-caption">
+                  <span>01 / EXTERIOR</span>
+                  <h3>Presencia NISMO</h3>
+                  <p>Vista exterior del vehículo</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="../images/nismo-interior-hero.jpg" alt="Interior del Nissan Note NISMO" />
+                <div class="gallery-photo-caption">
+                  <span>02 / INTERIOR</span>
+                  <h3>Cabina deportiva</h3>
+                  <p>Un vistazo al interior</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="../images/nismo-detalles-hero.jpg" alt="Detalles deportivos del Nissan Note NISMO" />
+                <div class="gallery-photo-caption">
+                  <span>03 / DETALLES</span>
+                  <h3>Detalles NISMO</h3>
+                  <p>Acabados y carácter deportivo</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#nismoGalleryCarousel" data-bs-slide="prev" aria-label="Foto anterior">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#nismoGalleryCarousel" data-bs-slide="next" aria-label="Foto siguiente">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
           </div>
         </div>
       </section>
