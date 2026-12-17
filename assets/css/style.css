@@ -598,7 +598,7 @@ body {
 footer {
   background: var(--dark);
   border-top: 1px solid var(--gray);
-  padding: 60px 0 24px;
+  padding: 42px 0 20px;
   position: relative;
 }
 
@@ -649,7 +649,7 @@ footer p { color: var(--light-gray); font-size: 0.85rem; }
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .footer-links a {
@@ -669,10 +669,10 @@ footer p { color: var(--light-gray); font-size: 0.85rem; }
   background: rgba(255,255,255,0.03);
   border: 1px solid var(--gray);
   border-radius: 4px;
-  padding: 20px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
 }
 
 .footer-contact-row {
@@ -728,7 +728,7 @@ footer p { color: var(--light-gray); font-size: 0.85rem; }
 
 .footer-divider {
   border-color: var(--gray);
-  margin: 40px 0 20px;
+  margin: 26px 0 16px;
 }
 
 .footer-copy {
@@ -762,6 +762,64 @@ footer p { color: var(--light-gray); font-size: 0.85rem; }
 .content-section {
   background: var(--black);
   padding: 70px 0;
+}
+
+.media-placeholder {
+  min-height: 230px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  background: linear-gradient(135deg, var(--gray), var(--dark2));
+  border: 1px solid rgba(224,0,0,0.3);
+  border-radius: 4px;
+  color: var(--white);
+}
+
+.media-placeholder i,
+.media-video-placeholder > i {
+  color: var(--red);
+  font-size: 2.5rem;
+}
+
+.media-placeholder span {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.media-placeholder small {
+  color: var(--light-gray);
+  font-size: 0.75rem;
+}
+
+.media-video-placeholder {
+  min-height: 280px;
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(135deg, var(--dark2), #1a0000);
+  border: 1px solid rgba(224,0,0,0.3);
+  border-radius: 4px;
+}
+
+.media-video-placeholder h3 {
+  margin: 14px 0 6px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.media-video-placeholder p {
+  margin: 0;
+  color: var(--light-gray);
 }
 
 .spec-card {
