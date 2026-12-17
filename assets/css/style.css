@@ -1545,6 +1545,14 @@ body {
 .footer-links a:hover { transform: translateX(3px); }
 .footer-contact-intro { margin: 0 0 12px; color: var(--light-gray); font-size: 0.82rem; }
 
+.footer-contact-intro a {
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer-contact-intro a:hover { color: var(--red-glow); }
+
 .footer-whatsapp-link {
   display: flex;
   align-items: center;
