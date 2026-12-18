@@ -2038,7 +2038,8 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .footer-brand-subtitle::before,
-  .footer-brand-subtitle::after { animation: none; }
+  .footer-brand-subtitle::after,
+  .footer-links a .footer-pulse-icon { animation: none; }
 }
 
 .footer-description {
@@ -2080,6 +2081,20 @@ body {
   background: transparent;
   color: var(--red);
   font-size: 0.88rem;
+}
+
+.footer-links a .footer-pulse-icon {
+  width: auto;
+  height: auto;
+  margin-left: auto;
+  color: var(--red-glow);
+  font-size: 1rem;
+  animation: footer-hand-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes footer-hand-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.75; }
+  50% { transform: scale(1.18); opacity: 1; }
 }
 
 .footer-links a:hover { transform: translateX(3px); }
@@ -2152,4 +2167,8 @@ body {
   .site-footer { padding-top: 34px; }
   .footer-bottom { align-items: flex-start; flex-direction: column; gap: 7px; margin-top: 24px; }
   .footer-whatsapp-link { max-width: none; }
+  .vehicle-block h4 { font-size: 0.95rem; }
+  .vehicle-table { font-size: 0.69rem; line-height: 1.15; }
+  .vehicle-table td { padding: 4px; }
+  .vehicle-table .vehicle-section-row td { padding: 5px 4px; font-size: 0.72rem; }
 }
