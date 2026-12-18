@@ -205,9 +205,31 @@ body {
   object-fit: cover;
   user-select: none;
   -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  pointer-events: none;
 }
 
-.hero-photo-image[hidden],
+.hero-photo-carousel .carousel-item {
+  position: relative;
+  height: 560px;
+}
+
+.hero-photo-carousel .hero-photo-image {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.hero-photo-carousel .hero-photo-image.is-loaded {
+  opacity: 1;
+}
+
+.hero-photo-carousel .hero-photo-fallback {
+  position: absolute;
+  inset: 0;
+}
+
 .hero-photo-fallback[hidden] { display: none !important; }
 
 .hero-photo-carousel .carousel-item.active .hero-photo-image {
@@ -269,19 +291,36 @@ body {
   text-transform: uppercase;
 }
 
+.hero-title .brand {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--white);
+  font-size: 0.9em;
+  font-weight: 800;
+  letter-spacing: 6px;
+}
+
 .hero-title .model {
   color: var(--red);
-  display: block;
+  display: inline-block;
   text-shadow: 0 0 40px rgba(224,0,0,0.5), 0 0 80px rgba(224,0,0,0.2);
 }
 
 .hero-title .version {
-  font-size: 0.38em;
-  letter-spacing: 10px;
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 0.42em;
+  letter-spacing: 4px;
   color: var(--light-gray);
-  display: block;
-  margin-top: 6px;
   font-weight: 400;
+}
+
+.japan-flag {
+  display: inline-block;
+  margin-left: 7px;
+  font-size: 0.58em;
+  vertical-align: 0.12em;
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.35));
 }
 
 .hero-desc {
@@ -295,7 +334,7 @@ body {
 .hero-copy-title {
   color: var(--white);
   font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-  font-size: 1rem;
+  font-size: 1.12rem;
   font-weight: 800;
   line-height: 1.25;
   margin-bottom: 12px;
@@ -589,6 +628,16 @@ body {
   font-size: 0.88rem;
   line-height: 1.7;
   font-weight: 400;
+}
+
+.feature-card-cylinders {
+  border-top-color: var(--red-glow);
+  background: linear-gradient(145deg, rgba(224,0,0,0.09), rgba(255,255,255,0.035));
+}
+
+.feature-card-cylinders .feature-icon {
+  background: rgba(224,0,0,0.14);
+  box-shadow: 0 0 24px rgba(224,0,0,0.18);
 }
 
 /* ===== CTA ===== */
@@ -1065,6 +1114,73 @@ body {
   background: linear-gradient(135deg, var(--black), var(--dark2), #1a0000);
   padding: 100px 0 60px;
   border-bottom: 2px solid var(--red);
+  overflow: hidden;
+}
+
+.racing-mark {
+  position: relative;
+  width: 140px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  color: var(--red);
+  font-size: 2.1rem;
+  filter: drop-shadow(0 0 10px rgba(224, 0, 0, 0.55));
+}
+
+.racing-mark i {
+  position: relative;
+  z-index: 2;
+  animation: racing-car-pulse 1.8s ease-in-out infinite;
+}
+
+.racing-line {
+  position: absolute;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--red), transparent);
+  transform-origin: center;
+  opacity: 0;
+  animation: racing-line-sweep 1.8s ease-out infinite;
+}
+
+.racing-line-one {
+  width: 42px;
+  left: 0;
+  top: 13px;
+}
+
+.racing-line-two {
+  width: 58px;
+  left: -8px;
+  top: 28px;
+  animation-delay: 0.18s;
+}
+
+.racing-line-three {
+  width: 42px;
+  right: 0;
+  top: 13px;
+  animation-delay: 0.36s;
+}
+
+.racing-line-four {
+  width: 58px;
+  right: -8px;
+  top: 28px;
+  animation-delay: 0.54s;
+}
+
+@keyframes racing-car-pulse {
+  0%, 100% { transform: translateX(-2px) scale(1); }
+  50% { transform: translateX(3px) scale(1.07); }
+}
+
+@keyframes racing-line-sweep {
+  0% { opacity: 0; transform: scaleX(0.35); }
+  35% { opacity: 1; }
+  100% { opacity: 0; transform: scaleX(1.15); }
 }
 
 .page-hero h1 {
@@ -1350,10 +1466,10 @@ body {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
 }
 
-.video-showcase-frame iframe {
+.video-showcase-frame video {
   width: 100%;
   height: 100%;
-  border: 0;
+  object-fit: contain;
 }
 
 .spec-card {
@@ -1443,6 +1559,129 @@ body {
   padding: 4px 10px;
   font-weight: 700;
   border-radius: 2px;
+}
+
+/* ===== DOCUMENT TABLE ===== */
+.vehicle-block h4 {
+  font-size: 1.05rem;
+  margin-bottom: 14px;
+}
+
+.vehicle-table-wrap {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.vehicle-table {
+  --bs-table-bg: #101010;
+  --bs-table-color: var(--white);
+  --bs-table-border-color: rgba(255, 255, 255, 0.09);
+  table-layout: fixed;
+  font-size: 0.82rem;
+  line-height: 1.25;
+}
+
+.vehicle-table td {
+  padding: 6px 7px;
+  vertical-align: middle;
+}
+
+.vehicle-table td:nth-child(1),
+.vehicle-table td:nth-child(3) {
+  width: 24%;
+  color: var(--light-gray);
+  font-weight: 600;
+}
+
+.vehicle-table td:nth-child(2),
+.vehicle-table td:nth-child(4) {
+  width: 26%;
+  color: var(--white);
+  font-weight: 700;
+}
+
+.vehicle-table .vehicle-section-row td {
+  padding: 7px 8px;
+  background: #1d1d1d;
+  color: var(--red);
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-size: 0.84rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+.document-block h4 {
+  font-size: 1.05rem;
+  margin-bottom: 14px;
+}
+
+.document-table-wrap {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.document-table {
+  --bs-table-bg: #101010;
+  --bs-table-color: var(--white);
+  --bs-table-border-color: rgba(255, 255, 255, 0.09);
+  --bs-table-hover-bg: rgba(224, 0, 0, 0.08);
+  --bs-table-hover-color: var(--white);
+  min-width: 610px;
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.document-table th,
+.document-table td {
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+
+.document-table th {
+  background: #1d1d1d;
+  color: var(--red);
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.document-table th:nth-child(1) { width: 52%; }
+.document-table th:nth-child(2) { width: 15%; }
+.document-table th:nth-child(3) { width: 33%; }
+
+.document-table td:first-child {
+  color: var(--white);
+  font-weight: 700;
+}
+
+.document-title,
+.document-subtitle {
+  display: block;
+}
+
+.document-subtitle {
+  margin-top: 2px;
+  color: var(--light-gray);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.document-table td:last-child {
+  color: var(--light-gray);
+}
+
+.document-yes {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #5be39a;
+  font-weight: 800;
+  white-space: nowrap;
 }
 
 /* ===== ZONA FRANCA CARD ===== */
@@ -1591,6 +1830,7 @@ body {
 /* ===== RESPONSIVE ===== */
 @media (max-width: 992px) {
   .hero-photo-main { height: 420px; }
+  .hero-photo-carousel .carousel-item { height: 420px; }
   .hero { padding: 60px 0; }
 }
 
@@ -1600,6 +1840,7 @@ body {
   .hero .row { flex-direction: column; }
   .hero .col-lg-5, .hero .col-lg-7 { width: 100% !important; max-width: 100% !important; flex: 0 0 100% !important; }
   .hero-photo-main { height: 300px; }
+  .hero-photo-carousel .carousel-item { height: 300px; }
   .hero-photo-wrap { margin-top: 8px; }
   .hero-title { font-size: clamp(2rem, 10vw, 3rem); }
   .hero-desc { font-size: 0.82rem; max-width: 100%; margin: 14px 0 24px; }
@@ -1673,11 +1914,17 @@ body {
   .hero-title { font-size: 1.8rem; }
   .stat-number { font-size: 1rem; }
   .hero-photo-main { height: 260px; }
+  .hero-photo-carousel .carousel-item { height: 260px; }
   #mainCarousel .carousel-item { height: 180px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .hero-photo-carousel .carousel-item.active .hero-photo-image {
+    animation: none;
+  }
+
+  .racing-mark i,
+  .racing-line {
     animation: none;
   }
 }
@@ -1708,7 +1955,7 @@ body {
   box-shadow: none;
 }
 
-.footer-brand { font-size: 1rem; letter-spacing: 1.5px; }
+.footer-brand { font-size: 1.12rem; letter-spacing: 1.2px; }
 
 .footer-brand-subtitle {
   position: relative;
@@ -1721,7 +1968,7 @@ body {
   background: linear-gradient(105deg, rgba(224,0,0,0.2), rgba(224,0,0,0.04));
   color: var(--white);
   font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 1.5px;
   clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 100%, 0 100%);
@@ -1764,7 +2011,8 @@ body {
 .footer-description {
   margin: 0 0 13px;
   color: var(--light-gray);
-  font-size: 0.82rem;
+  font-size: 0.9rem;
+  line-height: 1.35;
 }
 
 .footer-badge {
@@ -1777,16 +2025,17 @@ body {
 .footer-heading {
   margin: 3px 0 14px;
   color: var(--white);
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   letter-spacing: 1.8px;
 }
 
-.footer-links { gap: 8px; }
+.footer-links { gap: 5px; }
 
 .footer-links a {
   gap: 9px;
   padding: 2px 0;
-  font-size: 0.83rem;
+  font-size: 0.92rem;
+  line-height: 1.15;
   transition: color 0.2s ease, transform 0.2s ease;
 }
 
@@ -1801,7 +2050,7 @@ body {
 }
 
 .footer-links a:hover { transform: translateX(3px); }
-.footer-contact-intro { margin: 0 0 12px; color: var(--light-gray); font-size: 0.82rem; }
+.footer-contact-intro { margin: 0 0 10px; color: var(--light-gray); font-size: 0.9rem; line-height: 1.35; }
 
 .footer-contact-intro a {
   color: var(--white);
@@ -1846,8 +2095,8 @@ body {
 }
 
 .footer-whatsapp-copy { display: flex; flex-direction: column; gap: 2px; }
-.footer-whatsapp-copy strong { font-size: 0.82rem; font-weight: 700; }
-.footer-whatsapp-copy small { color: var(--light-gray); font-size: 0.75rem; }
+.footer-whatsapp-copy strong { font-size: 0.92rem; font-weight: 700; line-height: 1.15; }
+.footer-whatsapp-copy small { color: var(--light-gray); font-size: 0.84rem; line-height: 1.15; }
 .footer-whatsapp-arrow { margin-left: auto; color: var(--red); }
 
 .footer-bottom {
@@ -1859,7 +2108,8 @@ body {
   padding: 14px 0;
   border-top: 1px solid rgba(255,255,255,0.08);
   color: #777;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
+  line-height: 1.25;
 }
 
 .footer-thanks { color: #888; }

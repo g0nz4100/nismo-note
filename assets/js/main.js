@@ -31,7 +31,7 @@ document.querySelectorAll('.nav-link').forEach(link => {
 document.querySelectorAll('.hero-photo-image').forEach(image => {
   const updateVisibility = () => {
     const isLoaded = image.complete && image.naturalWidth > 0;
-    image.hidden = !isLoaded;
+    image.classList.toggle('is-loaded', isLoaded);
     image.nextElementSibling.hidden = isLoaded;
   };
 
@@ -44,6 +44,10 @@ document.querySelectorAll('.hero-photo-image, .gallery-carousel img').forEach(im
   image.draggable = false;
   image.addEventListener('contextmenu', event => event.preventDefault());
   image.addEventListener('dragstart', event => event.preventDefault());
+});
+
+document.querySelectorAll('.hero-photo-wrap, .gallery-carousel').forEach(container => {
+  container.addEventListener('contextmenu', event => event.preventDefault());
 });
 
 // ===== SPEED LINES =====
