@@ -109,8 +109,40 @@ body {
 .nav-link:hover::after { width: 80%; }
 .nav-link.active { color: var(--red) !important; }
 
-.navbar-toggler { border-color: var(--red); }
-.navbar-toggler-icon { filter: invert(1); }
+.navbar-toggler {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--red);
+  border-radius: 4px;
+  background: rgba(224, 0, 0, 0.08);
+}
+
+.navbar-toggler:hover,
+.navbar-toggler:focus-visible {
+  background: rgba(224, 0, 0, 0.18);
+}
+
+.navbar-toggler-icon {
+  width: 24px;
+  height: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-image: none;
+  filter: none;
+}
+
+.navbar-toggler-icon span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+}
 
 .nav-whatsapp {
   display: inline-flex;
