@@ -2086,15 +2086,15 @@ body {
 .footer-links a .footer-pulse-icon {
   width: auto;
   height: auto;
-  margin-left: auto;
+  margin-left: 2px;
   color: var(--red-glow);
   font-size: 1rem;
   animation: footer-hand-pulse 1.6s ease-in-out infinite;
 }
 
 @keyframes footer-hand-pulse {
-  0%, 100% { transform: scale(1); opacity: 0.75; }
-  50% { transform: scale(1.18); opacity: 1; }
+  0%, 100% { transform: rotate(-90deg) scale(1); opacity: 0.75; }
+  50% { transform: rotate(-90deg) scale(1.18); opacity: 1; }
 }
 
 .footer-links a:hover { transform: translateX(3px); }
