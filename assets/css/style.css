@@ -59,16 +59,17 @@ body {
 
 .navbar-brand {
   font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-  font-size: 1.2rem;
+  font-size: 1.45rem;
   font-weight: 800;
   letter-spacing: 4px;
   color: var(--white) !important;
+  text-transform: uppercase;
 }
 
 .navbar-brand span { color: var(--red); }
 
-.navbar-en-venta {
-  font-size: 0.5rem;
+.navbar-origin {
+  font-size: 0.72rem;
   letter-spacing: 2px;
   color: var(--red);
   border: 1px solid rgba(224,0,0,0.4);
@@ -76,11 +77,12 @@ body {
   border-radius: 2px;
   vertical-align: middle;
   margin-left: 6px;
-  display: none;
+  display: inline-block;
+  text-transform: uppercase;
 }
 
 @media (max-width: 768px) {
-  .navbar-en-venta { display: inline-block; }
+  .navbar-origin { display: inline-block; }
 }
 
 .nav-link {
@@ -88,7 +90,7 @@ body {
   font-weight: 500;
   letter-spacing: 2px;
   text-transform: uppercase;
-  font-size: 0.78rem;
+  font-size: 0.95rem;
   transition: color 0.3s;
   position: relative;
   padding: 8px 16px !important;
@@ -531,6 +533,7 @@ body {
   color: var(--light-gray);
   font-size: 0.85rem;
   letter-spacing: 1.5px;
+  text-transform: uppercase;
   margin-top: 18px;
   font-weight: 400;
 }
@@ -1910,7 +1913,7 @@ body {
 
   /* Footer */
   .site-footer { padding: 48px 0 20px; }
-  .footer-brand { font-size: 0.95rem; letter-spacing: 2px; }
+  .footer-brand { font-size: 1.1rem; letter-spacing: 2px; }
   .footer-contact-card { padding: 0; }
   .footer-contact-value { font-size: 0.85rem; }
   .footer-divider { margin: 24px 0 14px; }
@@ -1918,7 +1921,8 @@ body {
   /* Navbar */
   .navbar { padding: 10px 0; }
   .navbar .container { padding: 0 16px; }
-  .navbar-brand { font-size: 0.9rem; letter-spacing: 2px; }
+  .navbar-brand { font-size: 1.05rem; letter-spacing: 2px; }
+  .navbar-origin { font-size: 0.62rem; letter-spacing: 1px; }
   .navbar-toggler { padding: 4px 8px; margin-left: auto; }
   .navbar-collapse { background: rgba(10,10,10,0.98); padding: 12px 16px; border-top: 1px solid rgba(224,0,0,0.2); margin-top: 8px; }
   .nav-link { padding: 10px 8px !important; font-size: 0.75rem; }
@@ -1988,7 +1992,11 @@ body {
   box-shadow: none;
 }
 
-.footer-brand { font-size: 1.12rem; letter-spacing: 1.2px; }
+.footer-brand {
+  font-size: 1.35rem;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
 
 .footer-brand-subtitle {
   position: relative;
